@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlaskHub | Docker TP</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            <span>Flask<span class="highlight">Hub</span></span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Accueil</a>
+            <a href="#features">Fonctionnalités</a>
+            <a href="#about">À propos</a>
+        </div>
+
+        <a href="#about" class="nav-button">Découvrir →</a>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    Application en ligne
+                </div>
+
+                <h1>
+                    Votre première
+                    application <span class="gradient-text">Flask.</span>
+                </h1>
+
+                <p class="description">
+                    Une application web développée avec Python Flask
+                    et déployée dans un environnement Docker.
+                    Simple, rapide et prête à fonctionner.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#features" class="primary-button">
+                        Explorer le projet →
+                    </a>
+                    <a href="#about" class="secondary-button">
+                        En savoir plus
+                    </a>
+                </div>
+
+                <div class="hero-info">
+                    <div>
+                        <strong>Python</strong>
+                        <span>Backend</span>
+                    </div>
+                    <div>
+                        <strong>Flask</strong>
+                        <span>Framework</span>
+                    </div>
+                    <div>
+                        <strong>Docker</strong>
+                        <span>Deployment</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="visual">
+                <div class="glow"></div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <div class="circles">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span>app.py</span>
+                    </div>
+
+                    <div class="code-content">
+                        <p><span class="purple">from</span> flask
+                           <span class="purple">import</span> Flask</p>
+                        <br>
+                        <p>app = Flask(__name__)</p>
+                        <br>
+                        <p><span class="yellow">@app.route</span>(<span class="green">"/"</span>)</p>
+                        <p><span class="purple">def</span> <span class="blue">hello</span>():</p>
+                        <p class="indent">
+                            <span class="purple">return</span>
+                            <span class="green">"Hello Docker!"</span>
+                        </p>
+                        <br>
+                        <p class="comment"># Your application is running!</p>
+                    </div>
+
+                    <div class="terminal">
+                        <span class="terminal-dot"></span>
+                        <span>Server running on port 5000</span>
+                        <span class="terminal-check">✓</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="features" id="features">
+
+            <div class="section-heading">
+                <span class="eyebrow">TECHNOLOGIES</span>
+                <h2>Un projet, trois technologies.</h2>
+                <p>Les outils essentiels pour créer et déployer une application web.</p>
+            </div>
+
+            <div class="cards">
+
+                <article class="feature-card">
+                    <div class="card-icon python-icon">Py</div>
+                    <h3>Python</h3>
+                    <p>Un langage puissant et polyvalent pour développer la logique de votre application.</p>
+                    <span class="card-tag">Programming language</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon flask-icon">Fl</div>
+                    <h3>Flask</h3>
+                    <p>Un framework web léger pour créer des applications et gérer les routes.</p>
+                    <span class="card-tag">Web framework</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon docker-icon">D</div>
+                    <h3>Docker</h3>
+                    <p>Une plateforme permettant de conteneuriser et déployer facilement l'application.</p>
+                    <span class="card-tag">Container platform</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="about" id="about">
+            <div>
+                <span class="eyebrow">À PROPOS DU PROJET</span>
+                <h2>Apprendre en construisant.</h2>
+                <p>
+                    Cette application est réalisée dans le cadre d'un
+                    travail pratique sur Docker. Elle illustre le
+                    développement d'une application Flask et son
+                    déploiement dans un conteneur.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>Tout fonctionne !</strong>
+                    <p>Votre serveur Flask est opérationnel.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">
+            <span class="logo-icon">F</span>
+            Flask<span class="highlight">Hub</span>
+        </div>
+        <p>Built with Python, Flask & Docker · 2026</p>
+    </footer>
+
+</body>
+</html>
